@@ -1,0 +1,25 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# CMake / IDE artifacts
+CMakeLists.txt.user
+.vscode/
+.idea/
+*.autosave
+
+# SQLite runtime database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.a
+*.so
+*.exe
+Testing/
